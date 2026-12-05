@@ -1,0 +1,4 @@
+slug: zapper
+type: github
+remote: mp-lb/zapper
+setupCommand: zap task setup
