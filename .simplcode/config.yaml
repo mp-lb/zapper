@@ -1,4 +1,6 @@
 slug: zapper
 type: github
 remote: mp-lb/zapper
+emoji: ⚡️
+description: The process manager for agents.
 setupCommand: zap task setup
