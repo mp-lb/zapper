@@ -3,4 +3,8 @@ type: github
 remote: mp-lb/zapper
 emoji: ⚡️
 description: The process manager for agents.
+tags:
+- mp-lb
+- fssstack
+- arcnet
 setupCommand: zap task setup
