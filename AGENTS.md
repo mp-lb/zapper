@@ -109,7 +109,14 @@ Always build with `pnpm build` after making changes if you're on the main branch
 
 ## Standards and extensions
 
-When asked to “read the xyz standard”, list the available standards with `fm ls shared/fssstack/standards --store mp-lb/stackforge`, then read the matching file with `fm read shared/fssstack/standards/<file>.md --store mp-lb/stackforge`. Read the relevant guidance before changing the corresponding code; do not guess a filename when the match is unclear.
+Coding standards for this stack are skills. Use the matching one before changing the corresponding code:
+
+- `fssstack-code-style`: TypeScript style and package boundaries.
+- `fssstack-frontend`: components, layout, data fetching, states and formatting.
+- `fssstack-backend`: data modelling, errors, logging, events, roles and environment variables.
+- `fssstack-libraries`: publishable libraries and CLIs.
+
+Patterns we use often are skills too, named `dev-*-pattern` (for example `dev-first-class-jobs-pattern` or `dev-plugin-module-pattern`). When asked to use a pattern by name, use its skill.
 
 Discover extensions with `fm ls shared/fssstack/extensions --store mp-lb/stackforge`, then read `fm read shared/fssstack/extensions/<extension>/README.md --store mp-lb/stackforge` for setup or updates. Follow the installed project's configuration and preserve its specific behavior.
 
@@ -143,7 +150,7 @@ Write project scripts in TypeScript in the package that owns the behaviour, or `
 
 ## Documentation
 
-Keep project-specific documentation in `docs/` and update it with behavior changes. Follow the project's own instructions for any Forum sync mapping; read shared standards and extension setup from their Forum stores.
+Keep project-specific documentation in `docs/` and update it with behavior changes. Follow the project's own instructions for any Forum sync mapping; coding standards are skills, and extension setup is read from Forum.
 
 ### Documentation layout
 
@@ -156,10 +163,11 @@ This project's docs live under `docs/` with a fixed layout — keep to it:
   feature docs, architecture notes, setup runbooks, how-things-work explainers —
   lives here. When you write a doc about how something works, it goes in
   `docs/internals/`, never loose at the root.
-- **Shared standards and extensions** live in Forum. Read them directly from
-  `mp-lb/stackforge` (under `shared/fssstack/standards/` and `shared/fssstack/extensions/`).
+- **Shared standards and extensions** live outside the repo: standards are the
+  `fssstack-*` skills, and extensions are read from `mp-lb/stackforge` (under
+  `shared/fssstack/extensions/`).
 - **`docs/public/`** *(libraries only)* — the opt-in published surface the docs
-  site renders (see `fm read shared/fssstack/standards/libs.md --store mp-lb/stackforge`). Everything else in `docs/` is
+  site renders (see the `fssstack-libraries` skill). Everything else in `docs/` is
   unpublished by default.
 
 The project documentation block states whether `docs/` syncs to a dedicated
