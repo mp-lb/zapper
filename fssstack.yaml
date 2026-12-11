@@ -1,7 +1,7 @@
 type: fssstack
 name: Zapper
 emoji: ⚡️
-description: "Zapper process manager CLI (cannot supervise itself)"
+description: "Run your projects without the need to think."
 projectSlug: zapper
 packagePrefix: "@mp-lb"
 shadcnPreset: b1a1M7Tvs
