@@ -2,9 +2,9 @@ slug: zapper
 type: github
 remote: mp-lb/zapper
 emoji: ⚡️
-description: The process manager for agents.
+description: Run your projects without the need to think.
 tags:
-- mp-lb
-- fssstack
-- arcnet
+  - mp-lb
+  - fssstack
+  - arcnet
 setupCommand: zap task setup
