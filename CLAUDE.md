@@ -2,9 +2,10 @@
 
 ## Agent context
 
-Agent instructions are compiled from reusable blocks in `context/`, with `context/index.md` listing the blocks in order. This keeps shared and project-specific instructions easy to maintain.
+Agent instructions are compiled from reusable blocks in `context/`, with `context/index.md` listing the blocks in order. This keeps shared and repo-specific instructions easy to maintain.
 
-Edit the blocks and index in `context/`. Run `zap task context-build` when you want to regenerate `AGENTS.md` and `CLAUDE.md`, and commit both outputs together. Shared context updates do not require downstream projects to recompile: the committed files remain the project’s chosen snapshot until it opts into a refresh. New projects compile once during setup.
+Edit the blocks and index in `context/`. Run `zap task context-build` when you want to regenerate `AGENTS.md` and `CLAUDE.md`, and commit both outputs together. Shared context updates do not require downstream repos to recompile: the committed files remain the repo’s chosen snapshot until it opts into a refresh. New repos compile once during setup.
+
 
 
 ## Code style
@@ -118,9 +119,10 @@ Coding standards for this stack are skills. Use the matching one before changing
 
 Patterns we use often are skills too, named `dev-*-pattern` (for example `dev-first-class-jobs-pattern` or `dev-plugin-module-pattern`). When asked to use a pattern by name, use its skill.
 
-Discover extensions with `fm ls shared/fssstack/extensions --store mp-lb/stackforge`, then read `fm read shared/fssstack/extensions/<extension>/README.md --store mp-lb/stackforge` for setup or updates. Follow the installed project's configuration and preserve its specific behavior.
+Discover extensions with `fm ls shared/fssstack/extensions --store mp-lb/stackforge`, then read `fm read shared/fssstack/extensions/<extension>/README.md --store mp-lb/stackforge` for setup or updates. Follow the installed repo's configuration and preserve its specific behavior.
 
-Read guidance remotely as needed. Do not create a project Forum store or `.forum/` documentation sync configuration, or install local mirrors of standards, extensions, skills or examples. Keep project-specific documentation in `docs/`.
+Read guidance remotely as needed. Do not create a repo Forum store or `.forum/` documentation sync configuration, or install local mirrors of standards, extensions, skills or examples. Keep repo-specific documentation in `docs/`.
+
 
 
 ## Development
@@ -133,33 +135,36 @@ The canonical tool versions are `.node-version` and `package.json#packageManager
 
 ### Local tool versions
 
-Mise is the base layer: it selects Node and the package manager. Zapper runs tasks and services on top of those tools. Run `mise trust` and `mise install` for checkout setup. With mise’s shell integration or shims configured, run commands normally, such as `zap task <task>`. Otherwise use `mise exec -- <command>` to select the project’s pinned tools.
+Mise is the base layer: it selects Node and the package manager. Zapper runs tasks and services on top of those tools. Run `mise trust` and `mise install` for checkout setup. With mise’s shell integration or shims configured, run commands normally, such as `zap task <task>`. Otherwise use `mise exec -- <command>` to select the repo’s pinned tools.
 
-Read Node from `.node-version` and pnpm from `package.json#packageManager`; `mise.toml` reads these pins rather than duplicating them. npm projects use npm bundled with Node. Preserve the project's versions and package manager. Keep locally built CLI entrypoints in a version-independent PATH directory so switching Node does not hide `zap` or `fm`.
+Read Node from `.node-version` and pnpm from `package.json#packageManager`; `mise.toml` reads these pins rather than duplicating them. npm repos use npm bundled with Node. Preserve the repo's versions and package manager. Keep locally built CLI entrypoints in a version-independent PATH directory so switching Node does not hide `zap` or `fm`.
+
 
 
 ## Validation
 
-Run the applicable configured checks, tests and builds; use `zap task check`, `zap task test` and `zap task build` where available. Run focused checks and follow project-specific validation instructions; report checks that could not run.
+Run the applicable configured checks, tests and builds; use `zap task check`, `zap task test` and `zap task build` where available. Run focused checks and follow repo-specific validation instructions; report checks that could not run.
+
 
 
 ## Scripts
 
-Write project scripts in TypeScript in the package that owns the behaviour, or `packages/scripts` when there is no natural owner, and include them in normal lint and typecheck checks. Expose each script as a thin Zap task that invokes it with `tsx` (for example, `zap t somemigration` runs `packages/scripts/somemigration.ts`); keep CI callers aligned when moving scripts.
+Write repo scripts in TypeScript in the package that owns the behaviour, or `packages/scripts` when there is no natural owner, and include them in normal lint and typecheck checks. Expose each script as a thin Zap task that invokes it with `tsx` (for example, `zap t somemigration` runs `packages/scripts/somemigration.ts`); keep CI callers aligned when moving scripts.
+
 
 
 ## Documentation
 
-Keep project-specific documentation in `docs/` and update it with behavior changes. Follow the project's own instructions for any Forum sync mapping; coding standards are skills, and extension setup is read from Forum.
+Keep repo-specific documentation in `docs/` and update it with behavior changes. Follow the repo's own instructions for any Forum sync mapping; coding standards are skills, and extension setup is read from Forum.
 
 ### Documentation layout
 
-This project's docs live under `docs/` with a fixed layout — keep to it:
+This repo's docs live under `docs/` with a fixed layout — keep to it:
 
-- **Root = project surface.** Only top-level, act-on-it files belong at the root
+- **Root = repo surface.** Only top-level, act-on-it files belong at the root
   of `docs/`: `README.md`, `STORY.md`, the task board (`*.board.json`), and any
   studies/positioning you want at eye level. Don't drop loose docs here.
-- **`docs/internals/` = this project's own docs.** Every system/engineering doc —
+- **`docs/internals/` = this repo's own docs.** Every system/engineering doc —
   feature docs, architecture notes, setup runbooks, how-things-work explainers —
   lives here. When you write a doc about how something works, it goes in
   `docs/internals/`, never loose at the root.
@@ -170,13 +175,15 @@ This project's docs live under `docs/` with a fixed layout — keep to it:
   site renders (see the `fssstack-libraries` skill). Everything else in `docs/` is
   unpublished by default.
 
-The project documentation block states whether `docs/` syncs to a dedicated
+The repo documentation block states whether `docs/` syncs to a dedicated
 Forum store. Do not copy shared standards or extensions into it.
+
 
 
 ## Delivery
 
-Push `main` to run the configured delivery workflows for applications and packages. Check GitHub Actions and follow any project-specific release exceptions. A new Cloud Run custom domain gets its HTTPS certificate 15–60 minutes after the first deploy; until then connections to it fail, which is expected.
+Push `main` to run the configured delivery workflows for applications and packages. Check GitHub Actions and follow any repo-specific release exceptions. A new Cloud Run custom domain gets its HTTPS certificate 15–60 minutes after the first deploy; until then connections to it fail, which is expected.
+
 
 
 <!-- Project types -->
@@ -201,16 +208,17 @@ CLI reference: https://ui.shadcn.com/docs/cli.
 
 ### Loading UI
 
-Use Shad's `FullScreenLoading` and dot-matrix loader for full-screen application/session readiness and root Suspense gates. Keep inline loaders inline and preserve the project theme. Electron offline recovery must use packaged assets, independently of the hosted frontend.
+Use Shad's `FullScreenLoading` and dot-matrix loader for full-screen application/session readiness and root Suspense gates. Keep inline loaders inline and preserve the repo theme. Electron offline recovery must use packaged assets, independently of the hosted frontend.
 
 Read `fm read shared/fssstack/extensions/shad/README.md --store mp-lb/stackforge` for registry installation and verification.
+
 
 
 <!-- Extensions -->
 
 ## ArcNet
 
-This project uses ArcNet. `.arcnet/arcnet.yaml` records its configured sources, consumers and selected deployment services. Read that configuration and the project’s delivery instructions before changing infrastructure. Minimal installations may only manage secrets/variables; do not assume an application is deployed.
+This repo uses ArcNet. `.arcnet/arcnet.yaml` records its configured sources, consumers and selected deployment services. Read that configuration and the repo’s delivery instructions before changing infrastructure. Minimal installations may only manage secrets/variables; do not assume an application is deployed.
 
 Keep deployment build paths, runtime entrypoints, health settings and domains aligned with the actual applications. Local databases are not automatically deployment services. Verify the relevant workflow and runtime result after delivery.
 
@@ -222,8 +230,9 @@ Read `.arcnet/arcnet.yaml` for the actual Forum sources and configured consumers
 
 After changing sources, run `arcnet secrets sync` or `arcnet variables sync` as appropriate and commit refreshed snapshots. Use `arcnet env check --password` for local validation and `arcnet env run --consumer <name> -- <command>` for a configured consumer. Keep plaintext, passwords and decryption keys out of context and Git.
 
-These delivery sources are distinct from local `.env` secrets and `.env.local` non-secret defaults where the project uses those files.
+These delivery sources are distinct from local `.env` secrets and `.env.local` non-secret defaults where the repo uses those files.
 
 ## Desktop releases
 
-Desktop release support is available even when this project has no Electron app. The managed desktop workflow is installed during setup and skips when no app exists; do not add signing consumers to ordinary validation merely for readiness. When adding Electron, follow `fm read shared/arcnet/desktop-releases.md --store mp-lb/stackforge` for app metadata and release credentials; the existing workflow discovers the app at runtime and, on each push to `main`, releases it when its installer inputs changed, versioned from the run number. Every desktop app uses this managed workflow; when adopting ArcNet with an existing desktop app, replace its custom release workflow. Desktop releases do not require hosted services. Electron Kit and the FSS Stack extension own runtime integration.
+Desktop release support is available even when this repo has no Electron app. The managed desktop workflow is installed during setup and skips when no app exists; do not add signing consumers to ordinary validation merely for readiness. When adding Electron, follow `fm read shared/arcnet/desktop-releases.md --store mp-lb/stackforge` for app metadata and release credentials; the existing workflow discovers the app at runtime and, on each push to `main`, releases it when its installer inputs changed, versioned from the run number. Every desktop app uses this managed workflow; when adopting ArcNet with an existing desktop app, replace its custom release workflow. Desktop releases do not require hosted services. Electron Kit and the FSS Stack extension own runtime integration.
+
