@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<rect x="0" y="0" width="1024" height="1024" rx="0" fill="#b9def0"/>
+<g fill="#161616">
+<rect x="144" y="144" width="128" height="128" fill-opacity="0.1"/>
+<rect x="296" y="144" width="128" height="128" fill-opacity="0.1"/>
+<rect x="448" y="144" width="128" height="128"/>
+<rect x="600" y="144" width="128" height="128"/>
+<rect x="752" y="144" width="128" height="128" fill-opacity="0.1"/>
+<rect x="144" y="296" width="128" height="128" fill-opacity="0.1"/>
+<rect x="296" y="296" width="128" height="128"/>
+<rect x="448" y="296" width="128" height="128"/>
+<rect x="600" y="296" width="128" height="128" fill-opacity="0.1"/>
+<rect x="752" y="296" width="128" height="128" fill-opacity="0.1"/>
+<rect x="144" y="448" width="128" height="128"/>
+<rect x="296" y="448" width="128" height="128"/>
+<rect x="448" y="448" width="128" height="128"/>
+<rect x="600" y="448" width="128" height="128"/>
+<rect x="752" y="448" width="128" height="128" fill-opacity="0.1"/>
+<rect x="144" y="600" width="128" height="128" fill-opacity="0.1"/>
+<rect x="296" y="600" width="128" height="128" fill-opacity="0.1"/>
+<rect x="448" y="600" width="128" height="128"/>
+<rect x="600" y="600" width="128" height="128"/>
+<rect x="752" y="600" width="128" height="128" fill-opacity="0.1"/>
+<rect x="144" y="752" width="128" height="128" fill-opacity="0.1"/>
+<rect x="296" y="752" width="128" height="128"/>
+<rect x="448" y="752" width="128" height="128"/>
+<rect x="600" y="752" width="128" height="128" fill-opacity="0.1"/>
+<rect x="752" y="752" width="128" height="128" fill-opacity="0.1"/>
+</g>
+<defs>
+<linearGradient id="pixel-sheen" x1="0" y1="0" x2="0.35" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity="0.38"/>
+<stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="pixel-rim" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity="0.7"/>
+<stop offset="0.5" stop-color="#fff" stop-opacity="0.12"/>
+<stop offset="1" stop-color="#000" stop-opacity="0.22"/>
+</linearGradient>
+</defs>
+<g>
+<rect x="448" y="144" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="452.48" y="148.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="600" y="144" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="604.48" y="148.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="296" y="296" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="300.48" y="300.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="448" y="296" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="452.48" y="300.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="144" y="448" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="148.48" y="452.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="296" y="448" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="300.48" y="452.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="448" y="448" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="452.48" y="452.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="600" y="448" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="604.48" y="452.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="448" y="600" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="452.48" y="604.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="600" y="600" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="604.48" y="604.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="296" y="752" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="300.48" y="756.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+<rect x="448" y="752" width="128" height="128" fill="url(#pixel-sheen)"/>
+<rect x="452.48" y="756.48" width="119.04" height="119.04" rx="5.12" fill="none" stroke="url(#pixel-rim)" stroke-width="8.96"/>
+</g>
+</svg>
