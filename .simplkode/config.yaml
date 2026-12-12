@@ -1,3 +1,4 @@
+# Derived from mp-lb.yaml. Edit that file, then copy its fields here (all but name).
 slug: zapper
 type: github
 remote: mp-lb/zapper

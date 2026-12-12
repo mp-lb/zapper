@@ -1,0 +1,13 @@
+# MAP Lab repo manifest. Edit this file; .simplkode/config.yaml is derived from it.
+slug: zapper
+name: Zapper
+type: github
+remote: mp-lb/zapper
+emoji: ⚡️
+description: Run your projects without the need to think.
+tags:
+  - mp-lb
+  - fssstack
+  - arcnet
+  - featured
+setupCommand: zap task setup
