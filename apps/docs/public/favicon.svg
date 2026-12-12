@@ -1,31 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
 <rect x="0" y="0" width="1024" height="1024" rx="0" fill="#b9def0"/>
 <g fill="#161616">
-<rect x="144" y="144" width="128" height="128" fill-opacity="0.1"/>
-<rect x="296" y="144" width="128" height="128" fill-opacity="0.1"/>
-<rect x="448" y="144" width="128" height="128"/>
-<rect x="600" y="144" width="128" height="128"/>
-<rect x="752" y="144" width="128" height="128" fill-opacity="0.1"/>
-<rect x="144" y="296" width="128" height="128" fill-opacity="0.1"/>
-<rect x="296" y="296" width="128" height="128"/>
-<rect x="448" y="296" width="128" height="128"/>
-<rect x="600" y="296" width="128" height="128" fill-opacity="0.1"/>
-<rect x="752" y="296" width="128" height="128" fill-opacity="0.1"/>
-<rect x="144" y="448" width="128" height="128"/>
-<rect x="296" y="448" width="128" height="128"/>
-<rect x="448" y="448" width="128" height="128"/>
-<rect x="600" y="448" width="128" height="128"/>
-<rect x="752" y="448" width="128" height="128" fill-opacity="0.1"/>
-<rect x="144" y="600" width="128" height="128" fill-opacity="0.1"/>
-<rect x="296" y="600" width="128" height="128" fill-opacity="0.1"/>
-<rect x="448" y="600" width="128" height="128"/>
-<rect x="600" y="600" width="128" height="128"/>
-<rect x="752" y="600" width="128" height="128" fill-opacity="0.1"/>
-<rect x="144" y="752" width="128" height="128" fill-opacity="0.1"/>
-<rect x="296" y="752" width="128" height="128"/>
-<rect x="448" y="752" width="128" height="128"/>
-<rect x="600" y="752" width="128" height="128" fill-opacity="0.1"/>
-<rect x="752" y="752" width="128" height="128" fill-opacity="0.1"/>
+<path d="M448 144h128v128h-128zM600 144h128v128h-128zM296 296h128v128h-128zM448 296h128v128h-128zM144 448h128v128h-128zM296 448h128v128h-128zM448 448h128v128h-128zM600 448h128v128h-128zM448 600h128v128h-128zM600 600h128v128h-128zM296 752h128v128h-128zM448 752h128v128h-128z"/>
+<path d="M144 144h128v128h-128zM296 144h128v128h-128zM752 144h128v128h-128zM144 296h128v128h-128zM600 296h128v128h-128zM752 296h128v128h-128zM752 448h128v128h-128zM144 600h128v128h-128zM296 600h128v128h-128zM752 600h128v128h-128zM144 752h128v128h-128zM600 752h128v128h-128zM752 752h128v128h-128z" fill-opacity="0.1"/>
 </g>
 <defs>
 <linearGradient id="pixel-sheen" x1="0" y1="0" x2="0.35" y2="1">
