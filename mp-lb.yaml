@@ -12,3 +12,12 @@ tags:
   - arcnet
   - featured
 setupCommand: zap task setup
+icon:
+  background: sky
+  foreground: ink
+  pixels:
+    - "..##."
+    - ".##.."
+    - "####."
+    - "..##."
+    - ".##.."
