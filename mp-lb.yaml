@@ -1,14 +1,6 @@
-# MAP Lab repo manifest. Edit this file; .simplkode/config.yaml is derived from it.
+# MAP Lab repo manifest. Name, emoji, description and tags come from its product manifest unless set here; .simplkode/config.yaml is derived from both.
 slug: zapper
-name: Zapper
 product: zapper
 type: github
 remote: mp-lb/zapper
-emoji: ⚡️
-description: Run your projects without the need to think.
-tags:
-  - mp-lb
-  - live
-  - fssstack
-  - arcnet
 setupCommand: zap task setup
