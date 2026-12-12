@@ -12,12 +12,3 @@ tags:
   - fssstack
   - arcnet
 setupCommand: zap task setup
-icon:
-  background: sky
-  foreground: ink
-  pixels:
-    - "..##."
-    - ".##.."
-    - "####."
-    - "..##."
-    - ".##.."
