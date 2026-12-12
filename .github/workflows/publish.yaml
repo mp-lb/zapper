@@ -8,6 +8,7 @@ on:
 permissions:
   contents: read
   id-token: write
+  packages: write
 
 concurrency:
   group: npm-release
@@ -37,3 +38,7 @@ jobs:
         run: pnpm exec arcnet packages verify
         env:
           ARCNET_RELEASE_RESULT: ${{ steps.publish.outputs.release_report }}
+      - name: Mirror public versions to GitHub Packages
+        run: pnpm exec arcnet packages mirror
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
