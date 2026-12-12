@@ -5,12 +5,6 @@ repository: mp-lb/zapper
 vercel:
   dnsZone: mp-lb.dev
   sites:
-    landing-page:
-      domain: zapper.mp-lb.dev
-      mode: existing
-      projectId: prj_GG85ll9XgHt3i7BGCqI0jRtnEdBJ
-      projectName: arcnet.zapper.landing-page
-      root: apps/landing-page
     docs:
       domain: docs.zapper.mp-lb.dev
       mode: existing

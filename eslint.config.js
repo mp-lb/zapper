@@ -10,10 +10,8 @@ export default [
     ],
     ignores: [
       "**/.zap/**",
-      "apps/landing-page/**",
       "apps/docs/**",
       "docs/**",
-      "infra/**",
       "**/test-fixtures/**",
       // e2e suite runs in a separate VM harness and isn't part of the build
       // tsconfig, so type-aware linting can't resolve it.

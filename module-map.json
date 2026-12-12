@@ -12,10 +12,6 @@
       "dependencies": []
     },
     {
-      "name": "@mp-lb/zapper-landing-page",
-      "dependencies": []
-    },
-    {
       "name": "@mp-lb/zapper-react",
       "dependencies": [
         "@mp-lb/zapper-sdk"

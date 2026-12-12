@@ -76,7 +76,7 @@ The dedicated Forum store `mp-lb/zapper` syncs the entire `docs/` folder. Run `f
 
 ## Project UI
 
-Frontend packages: `apps/landing-page`. Run component installation in the relevant package.
+Frontend packages: `apps/docs`. Run component installation in the relevant package.
 
 ## Validation
 

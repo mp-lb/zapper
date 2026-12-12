@@ -26,9 +26,8 @@ Infrastructure as code for your local development environment.
 ## Repository Layout
 
 - `packages/cli` — published CLI package (`@mp-lb/zapper`)
-- `apps/landing-page` — Next.js landing page
-- `docs` — VitePress documentation site and raw agent docs bundle
-- `infra` — Terraform-managed deployment resources for the landing page
+- `apps/docs` — the public docs site at docs.zapper.mp-lb.dev (Fumadocs). Zapper's page on mp-lb.dev is its landing page.
+- `docs` — repo docs and the raw agent docs bundle
 
 ## Tool versions
 
