@@ -2,7 +2,7 @@
 
 Zapper uses ArcNet’s ordered Forum sources declared in `.arcnet/arcnet.yaml`.
 The shared file is `mp-lb/mp-lb:/admin/standard-secrets.json.enc`; the project
-file is `mp-lb/mp-lb:/projects/zapper/secrets.json.enc`. Their encrypted
+file is `mp-lb/mp-lb:/repos/zapper/secrets.json.enc`. Their encrypted
 snapshots live under `.arcnet/secrets/`, while each source’s decryption key is
 stored as a GitHub repository secret.
 
@@ -14,6 +14,6 @@ locally, or use the generated validation workflow in GitHub, to confirm the
 snapshots decrypt and the selected keys exist.
 
 Use `arcnet secrets init --key ZAPPER_SECRETS_KEY --store mp-lb/mp-lb --path
-/projects/zapper/secrets.json.enc --repository mp-lb/zapper` when creating a
+/repos/zapper/secrets.json.enc --repository mp-lb/zapper` when creating a
 new project source. It prompts locally and uploads the recipient key directly
 to GitHub. The existing source needs only `arcnet secrets sync` after edits.

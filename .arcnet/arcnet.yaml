@@ -21,7 +21,7 @@ variables:
   store: mp-lb/mp-lb
   paths:
     - /admin/standard-variables.json
-    - /projects/zapper/variables.json
+    - /repos/zapper/variables.json
 secrets:
   sources:
     - key: ARCNET_STANDARD_SECRETS_KEY
@@ -29,7 +29,7 @@ secrets:
       path: /admin/standard-secrets.json.enc
     - key: ZAPPER_SECRETS_KEY
       store: mp-lb/mp-lb
-      path: /projects/zapper/secrets.json.enc
+      path: /repos/zapper/secrets.json.enc
   consumers:
     deploy:
       VERCEL_TOKEN: VERCEL_API_TOKEN
