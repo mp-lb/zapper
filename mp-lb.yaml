@@ -1,6 +1,7 @@
 # MAP Lab repo manifest. Edit this file; .simplkode/config.yaml is derived from it.
 slug: zapper
 name: Zapper
+product: zapper
 type: github
 remote: mp-lb/zapper
 emoji: ⚡️
