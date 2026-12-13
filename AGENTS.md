@@ -4,7 +4,8 @@
 
 Agent instructions are compiled from reusable blocks in `context/`, with `context/index.md` listing the blocks in order. This keeps shared and repo-specific instructions easy to maintain.
 
-Edit the blocks and index in `context/`. Run `zap task context-build` when you want to regenerate `AGENTS.md` and `CLAUDE.md`, and commit both outputs together. Shared context updates do not require downstream repos to recompile: the committed files remain the repo’s chosen snapshot until it opts into a refresh. New repos compile once during setup.
+Edit the blocks and index in `context/`. Run `zap task context-build` when you want to regenerate `AGENTS.md` and `CLAUDE.md`, and commit both outputs together.
+
 
 
 
@@ -29,7 +30,8 @@ Take extra care when organizing tests.
 
 ### Tech debt
 
-In general, follow the boy scout principle. But if you come across tech debt that's too big to address, add a .md doc to docs/tech-debt and raise it with the user.
+In general, follow the boy scout principle. If you come across tech debt that's too big to address, raise it with the user.
+
 
 
 # Zapper
@@ -42,7 +44,7 @@ A lightweight dev environment runner. Define your local dev setup in a single `z
 
 ### Related tooling
 
-Shared tooling is developed in sibling checkouts under `~/Work`: Zapper (`zapper`) runs tasks, Forum (`forum`) provides `fm`, Tools (`tools`) provides ArcNet, and the Stackforge skill set (`mp-lb/stackforge`) owns setup conventions. When a change belongs in an owned dependency, inspect and update that source repository as needed, follow its `AGENTS.md`, then rebuild/relink the CLI or update the consuming dependency. Verify the command resolves to the intended build.
+Shared tooling is developed in sibling checkouts under `~/Work`: Zapper (`zapper`) runs tasks, Forum (`forum`) provides `fm`, Tools (`tools`) provides ArcNet, and the FSS Stack and ArcNet stores (`mp-lb/fssstack`, `mp-lb/arcnet`) own setup conventions. When a change belongs in an owned dependency, inspect and update that source repository as needed, follow its `AGENTS.md`, then rebuild/relink the CLI or update the consuming dependency. Verify the command resolves to the intended build.
 
 ## Development
 
@@ -108,7 +110,7 @@ Always build with `pnpm build` after making changes if you're on the main branch
 
 * `pnpm lint:fix` — fix linting issues across workspace projects
 
-## Standards and extensions
+## Standards
 
 Coding standards for this stack are skills. Use the matching one before changing the corresponding code:
 
@@ -119,9 +121,6 @@ Coding standards for this stack are skills. Use the matching one before changing
 
 Patterns we use often are skills too, named `dev-*-pattern` (for example `dev-first-class-jobs-pattern` or `dev-plugin-module-pattern`). When asked to use a pattern by name, use its skill.
 
-Discover extensions with `fm ls shared/fssstack/extensions --store mp-lb/stackforge`, then read `fm read shared/fssstack/extensions/<extension>/README.md --store mp-lb/stackforge` for setup or updates. Follow the installed repo's configuration and preserve its specific behavior.
-
-Read guidance remotely as needed. Do not create a repo Forum store or `.forum/` documentation sync configuration, or install local mirrors of standards, extensions, skills or examples. Keep repo-specific documentation in `docs/`.
 
 
 
@@ -137,7 +136,8 @@ The canonical tool versions are `.node-version` and `package.json#packageManager
 
 Mise is the base layer: it selects Node and the package manager. Zapper runs tasks and services on top of those tools. Run `mise trust` and `mise install` for checkout setup. With mise’s shell integration or shims configured, run commands normally, such as `zap task <task>`. Otherwise use `mise exec -- <command>` to select the repo’s pinned tools.
 
-Read Node from `.node-version` and pnpm from `package.json#packageManager`; `mise.toml` reads these pins rather than duplicating them. npm repos use npm bundled with Node. Preserve the repo's versions and package manager. Keep locally built CLI entrypoints in a version-independent PATH directory so switching Node does not hide `zap` or `fm`.
+Read Node from `.node-version` and pnpm from `package.json#packageManager`; `mise.toml` reads these pins rather than duplicating them. npm repos use npm bundled with Node. Preserve the repo's versions and package manager.
+
 
 
 
@@ -155,7 +155,7 @@ Write repo scripts in TypeScript in the package that owns the behaviour, or `pac
 
 ## Documentation
 
-Keep repo-specific documentation in `docs/` and update it with behavior changes. Follow the repo's own instructions for any Forum sync mapping; coding standards are skills, and extension setup is read from Forum.
+Keep repo-specific documentation in `docs/` and update it with behavior changes.
 
 ### Documentation layout
 
@@ -168,15 +168,10 @@ This repo's docs live under `docs/` with a fixed layout — keep to it:
   feature docs, architecture notes, setup runbooks, how-things-work explainers —
   lives here. When you write a doc about how something works, it goes in
   `docs/internals/`, never loose at the root.
-- **Shared standards and extensions** live outside the repo: standards are the
-  `fssstack-*` skills, and extensions are read from `mp-lb/stackforge` (under
-  `shared/fssstack/extensions/`).
 - **`docs/public/`** *(libraries only)* — the opt-in published surface the docs
-  site renders (see the `fssstack-libraries` skill). Everything else in `docs/` is
+  site renders. Everything else in `docs/` is
   unpublished by default.
 
-The repo documentation block states whether `docs/` syncs to a dedicated
-Forum store. Do not copy shared standards or extensions into it.
 
 
 
@@ -206,11 +201,13 @@ Use the shared theme tokens and existing component variants for colors, typograp
 
 CLI reference: https://ui.shadcn.com/docs/cli.
 
-### Loading UI
+### Loading and not-found UI
 
 Use Shad's `FullScreenLoading` and dot-matrix loader for full-screen application/session readiness and root Suspense gates. Keep inline loaders inline and preserve the repo theme. Electron offline recovery must use packaged assets, independently of the hosted frontend.
 
-Read `fm read shared/fssstack/extensions/shad/README.md --store mp-lb/stackforge` for registry installation and verification.
+Render Shad's `PageNotFound` from the router's catch-all route instead of redirecting unknown URLs home.
+
+
 
 
 
@@ -222,8 +219,6 @@ This repo uses ArcNet. `.arcnet/arcnet.yaml` records its configured sources, con
 
 Keep deployment build paths, runtime entrypoints, health settings and domains aligned with the actual applications. Local databases are not automatically deployment services. Verify the relevant workflow and runtime result after delivery.
 
-Setup and updates: `fm read shared/fssstack/extensions/arcnet/README.md --store mp-lb/stackforge` and `fm read arcnet-setup/setup.md --store mp-lb/stackforge`.
-
 ## ArcNet secrets and variables
 
 Read `.arcnet/arcnet.yaml` for the actual Forum sources and configured consumers. Source values live in those stores; encrypted snapshots under `.arcnet/secrets/` are committed. GitHub repository secrets contain CI decryption keys, not the plaintext source values.
@@ -234,5 +229,7 @@ These delivery sources are distinct from local `.env` secrets and `.env.local` n
 
 ## Desktop releases
 
-Desktop release support is available even when this repo has no Electron app. The managed desktop workflow is installed during setup and skips when no app exists; do not add signing consumers to ordinary validation merely for readiness. When adding Electron, follow `fm read shared/arcnet/desktop-releases.md --store mp-lb/stackforge` for app metadata and release credentials; the existing workflow discovers the app at runtime and, on each push to `main`, releases it when its installer inputs changed, versioned from the run number. Every desktop app uses this managed workflow; when adopting ArcNet with an existing desktop app, replace its custom release workflow. Desktop releases do not require hosted services. Electron Kit and the FSS Stack extension own runtime integration.
+Desktop release support is available even when this repo has no desktop app. The managed desktop workflow is installed during setup and skips when no app exists; do not add signing consumers to ordinary validation merely for readiness. When an Electron or Tauri app is added, the existing workflow discovers the app at runtime and, on each push to `main`, releases it when its installer inputs changed, versioned from the run number. Desktop releases do not require hosted services.
+
+
 
