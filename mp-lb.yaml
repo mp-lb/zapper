@@ -1,6 +1,0 @@
-# MAP Lab repo manifest. Name, emoji, description and tags come from its product manifest unless set here; .simplkode/config.yaml is derived from both.
-slug: zapper
-product: zapper
-type: github
-remote: mp-lb/zapper
-setupCommand: zap task setup

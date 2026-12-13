@@ -1,4 +1,4 @@
-# Derived from mp-lb.yaml merged over its product manifest (inspect-repo prints it). Edit those, then copy the result here.
+# Derived from this repo's registry entry merged over its product (inspect-repo prints it). Edit the registry in Forum, then copy the result here.
 slug: zapper
 type: github
 remote: mp-lb/zapper
