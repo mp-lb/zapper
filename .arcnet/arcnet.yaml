@@ -12,17 +12,17 @@ vercel:
       root: apps/docs
       projectId: prj_hcjUvI2lEiA8b4FPkJWbM5i6SwMz
 variables:
-  store: mp-lb/mp-lb
+  store: mplb/mplb
   paths:
     - /admin/standard-variables.json
     - /repos/zapper/variables.json
 secrets:
   sources:
     - key: ARCNET_STANDARD_SECRETS_KEY
-      store: mp-lb/mp-lb
+      store: mplb/mplb
       path: /admin/standard-secrets.json.enc
     - key: ZAPPER_SECRETS_KEY
-      store: mp-lb/mp-lb
+      store: mplb/mplb
       path: /repos/zapper/secrets.json.enc
   consumers:
     deploy:

@@ -8,7 +8,7 @@ A lightweight dev environment runner. Define your local dev setup in a single `z
 
 ### Related tooling
 
-Shared tooling is developed in sibling checkouts under `~/Work`: Zapper (`zapper`) runs tasks, Forum (`forum`) provides `fm`, Tools (`tools`) provides ArcNet, and the FSS Stack store (`mp-lb/fssstack`) and the ArcNet branch of `deploy` own setup conventions. When a change belongs in an owned dependency, inspect and update that source repository as needed, follow its `AGENTS.md`, then rebuild/relink the CLI or update the consuming dependency. Verify the command resolves to the intended build.
+Shared tooling is developed in sibling checkouts under `~/Work`: Zapper (`zapper`) runs tasks, Forum (`forum`) provides `fm`, Tools (`tools`) provides ArcNet, and the FSS Stack store (`mplb/fssstack`) and the ArcNet branch of `deploy` own setup conventions. When a change belongs in an owned dependency, inspect and update that source repository as needed, follow its `AGENTS.md`, then rebuild/relink the CLI or update the consuming dependency. Verify the command resolves to the intended build.
 
 ## Development
 
@@ -31,7 +31,7 @@ Remember to `pnpm build` and link (usually already linked). Then cd into the exa
 
 The docs website also serves `/llms.txt` and `/llms-full.txt` from its MDX source.
 
-The dedicated Forum store `mp-lb/zapper` syncs the entire `docs/` folder. Run `fm sync` from the repository root before and after editing anything under `docs/`; resolve conflicts before continuing. This is the only sync rule. Project engineering notes live under `docs/tech/`. Public website source lives in `apps/docs/content/docs/`.
+The dedicated Forum store `mplb/zapper` syncs the entire `docs/` folder. Run `fm sync` from the repository root before and after editing anything under `docs/`; resolve conflicts before continuing. This is the only sync rule. Project engineering notes live under `docs/tech/`. Public website source lives in `apps/docs/content/docs/`.
 
 ### Documentation Freshness (Required)
 

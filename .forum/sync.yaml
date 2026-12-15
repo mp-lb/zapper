@@ -2,4 +2,4 @@ git:
   commit-message: Update doctrine docs
 sync:
   - target: docs
-    store: mp-lb/zapper
+    store: mplb/zapper
