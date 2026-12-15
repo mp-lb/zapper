@@ -3,13 +3,13 @@ project: zapper
 environment: mp-lb
 repository: mp-lb/zapper
 vercel:
-  dnsZone: mp-lb.dev
+  dnsZone: mplb.dev
   sites:
     docs:
-      domain: docs.zapper.mp-lb.dev
+      domain: docs.zapper.mplb.dev
       aliases:
-        - domain: docs.zapper.mplb.dev
-          dnsZone: mplb.dev
+        - domain: docs.zapper.mp-lb.dev
+          dnsZone: mp-lb.dev
       mode: existing
       projectName: arcnet.zapper.docs
       root: apps/docs

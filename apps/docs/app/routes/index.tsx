@@ -1,4 +1,4 @@
-// Zapper's landing page is its page on mp-lb.dev; the docs app's root sends
+// Zapper's landing page is its page on mplb.dev; the docs app's root sends
 // visitors to the documentation. A client-side meta refresh keeps
 // the route statically prerenderable (a server redirect breaks the SPA
 // fallback prerender).

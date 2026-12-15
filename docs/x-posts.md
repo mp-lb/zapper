@@ -1,7 +1,7 @@
 # Low-Key X Posts
 
 Default attachment strategy: use the landing page link card for most posts:
-`https://zapper.mp-lb.dev`
+`https://zapper.mplb.dev`
 
 Use images sparingly. The best image candidates are plain screenshots of the
 landing page or a real terminal session. Avoid
@@ -15,7 +15,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
    `zap.yaml`
 
-   https://zapper.mp-lb.dev
+   https://zapper.mplb.dev
 
    Attachment: landing page link card. No image.
 
@@ -28,7 +28,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
    Less shell history archaeology. Less "which terminal tab was that in?"
 
-   https://zapper.mp-lb.dev
+   https://zapper.mplb.dev
 
    Attachment: landing page link card. Optional image only if it is a real
    terminal screenshot showing these commands.
@@ -39,7 +39,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
    Zapper treats native processes and Docker containers as parts of the same local stack.
 
-   https://zapper.mp-lb.dev
+   https://zapper.mplb.dev
 
    Attachment: landing page link card. No image.
 
@@ -47,7 +47,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
    define your local system once, then stop memorizing how to boot it.
 
-   https://zapper.mp-lb.dev
+   https://zapper.mplb.dev
 
    Attachment: landing page link card. No image.
 
@@ -57,7 +57,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
    `zap status` is meant to make that less mysterious.
 
-   https://zapper.mp-lb.dev
+   https://zapper.mplb.dev
 
    Attachment: landing page link card. Optional image: cropped terminal output
    from `zap status` if it looks clean and real.
@@ -68,7 +68,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
    The goal is to make "how do I run this project?" boring.
 
-   https://zapper.mp-lb.dev
+   https://zapper.mplb.dev
 
    Attachment: landing page link card. No image.
 
@@ -78,7 +78,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
    Local stacks should have real instance boundaries.
 
-   https://zapper.mp-lb.dev
+   https://zapper.mplb.dev
 
    Attachment: landing page link card. No image.
 
@@ -90,7 +90,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
    Zapper gives them a concrete place to look.
 
-   https://zapper.mp-lb.dev
+   https://zapper.mplb.dev
 
    Attachment: landing page link card. No image.
 
@@ -98,7 +98,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
    It is trying to sit next to Docker and cover the messy native-process half of local development too.
 
-   https://zapper.mp-lb.dev
+   https://zapper.mplb.dev
 
    Attachment: landing page link card. No image.
 
@@ -106,7 +106,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     Zapper moves that into `zap.yaml` so the CLI, humans, and agents can all read the same thing.
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. Optional image: landing page screenshot
     if the link preview is not rendering well on X.
@@ -125,7 +125,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     keep going
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. Optional image only if it is a real
     terminal screenshot from this loop.
@@ -136,7 +136,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     That is the gap Zapper is for.
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. No image.
 
@@ -148,7 +148,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     one place to see what is running.
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. No image.
 
@@ -156,7 +156,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     If your frontend runs with `pnpm dev` and Postgres runs in Docker, your local runner should understand both.
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. No image.
 
@@ -166,7 +166,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     Zapper is built around that problem.
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. Optional image: CLI status output
     screenshot if it clearly shows multiple running projects.
@@ -175,7 +175,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     If a tool assumes one checkout, one set of ports, and one foreground terminal, it starts to fall apart fast.
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. No image.
 
@@ -185,7 +185,7 @@ polished promo graphics unless the post is explicitly announcing a release.
     Docker for containers.
     `zap.yaml` as the project contract.
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. No image.
 
@@ -193,7 +193,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     "Ask someone on the team which commands to run" should become "read the project file."
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. No image.
 
@@ -205,7 +205,7 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     That is the direction for Zapper.
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. Optional image: terminal screenshot,
     but only if it feels like a product-in-use screenshot rather than an ad.
@@ -214,6 +214,6 @@ polished promo graphics unless the post is explicitly announcing a release.
 
     Native services, Docker services, tasks, ports, logs, and cleanup in one place.
 
-    https://zapper.mp-lb.dev
+    https://zapper.mplb.dev
 
     Attachment: landing page link card. No image.

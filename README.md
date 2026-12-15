@@ -26,7 +26,7 @@ Infrastructure as code for your local development environment.
 ## Repository Layout
 
 - `packages/cli` — published CLI package (`@mp-lb/zapper`)
-- `apps/docs` — the public docs site at docs.zapper.mp-lb.dev (Fumadocs). Zapper's page on mp-lb.dev is its landing page.
+- `apps/docs` — the public docs site at docs.zapper.mplb.dev (Fumadocs). Zapper's page on mplb.dev is its landing page.
 - `docs` — repo docs and the raw agent docs bundle
 
 ## Tool versions
