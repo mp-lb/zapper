@@ -73,5 +73,3 @@ Always build with `pnpm build` after making changes if you're on the main branch
 * `pnpm build` — build all workspace projects
 
 * `pnpm lint:fix` — fix linting issues across workspace projects
-
-Edit `AGENTS.md` and run `cp AGENTS.md CLAUDE.md`. Commit both files together.
