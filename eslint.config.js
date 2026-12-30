@@ -1,4 +1,4 @@
-import { createBaseEslintConfig } from "@mp-lb/fssstack-config/eslint";
+import { createBaseEslintConfig } from "@mplb/fssstack-config/eslint";
 
 export default [
   ...createBaseEslintConfig({

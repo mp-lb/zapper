@@ -1,6 +1,6 @@
 # Local runtime compatibility
 
-Zapper is published as the npm package `@mp-lb/zapper`. Its executable uses
+Zapper is published as the npm package `@mplb/zapper`. Its executable uses
 Node.js from the user's environment via `#!/usr/bin/env node`.
 
 Project commands run in the user's project environment and may require

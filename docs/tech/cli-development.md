@@ -20,9 +20,8 @@ Zapper is a pnpm workspace:
 ## Getting started
 
 ```bash
-npm uninstall --global zapper-cli @maplab/zapper @mp-lb/zapper  # Start fresh
-pnpm remove --global zapper-cli @maplab/zapper @mp-lb/zapper     # Remove stale pnpm links
-pnpm add --global @mp-lb/zapper  # Make sure it's installed with pnpm
+npm uninstall --global zapper-cli @maplab/zapper @mp-lb/zapper @mplb/zapper  # Start fresh
+pnpm remove --global zapper-cli @maplab/zapper @mp-lb/zapper @mplb/zapper     # Remove stale pnpm links
 pnpm install
 pnpm build
 pnpm add --global "link:$(pwd)/packages/cli" --config.ignore-scripts=true
@@ -45,14 +44,14 @@ pnpm list -g --depth 0    # Should show @mp-lb/zapper link:<this checkout>/packa
 
 # Unlink when done
 pnpm remove --global @mp-lb/zapper
-npm install --global @mp-lb/zapper  # Reinstall from npm
+npm install --global @mplb/zapper  # Reinstall from npm
 ```
 
 If `zap` still points at an old checkout, remove the stale global package name
 and link again:
 
 ```bash
-pnpm remove --global zapper-cli @maplab/zapper @mp-lb/zapper
+pnpm remove --global zapper-cli @maplab/zapper @mp-lb/zapper @mplb/zapper
 pnpm build
 pnpm add --global "link:$(pwd)/packages/cli" --config.ignore-scripts=true
 ```

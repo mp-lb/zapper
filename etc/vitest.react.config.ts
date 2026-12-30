@@ -1,1 +1,1 @@
-export { default } from "@mp-lb/fssstack-testing/vitest/react";
+export { default } from "@mplb/fssstack-testing/vitest/react";

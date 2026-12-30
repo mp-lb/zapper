@@ -5,12 +5,12 @@ description: Use Zapper from React hooks with an explicit client boundary.
 
 # React SDK
 
-`@mp-lb/zapper-react` provides hooks for local project widgets without making browser code run Zapper directly.
+`@mplb/zapper-react` provides hooks for local project widgets without making browser code run Zapper directly.
 
 Install it with the core SDK:
 
 ```sh
-pnpm add @mp-lb/zapper-react @mp-lb/zapper-sdk
+pnpm add @mplb/zapper-react @mplb/zapper-sdk
 ```
 
 ## Client Boundary
@@ -22,7 +22,7 @@ import {
   ZapperProvider,
   createZapperFetchClient,
   useZapperProject,
-} from "@mp-lb/zapper-react";
+} from "@mplb/zapper-react";
 
 const client = createZapperFetchClient({ endpoint: "/api/zapper" });
 
@@ -61,10 +61,10 @@ The endpoint should implement the `ZapperProjectClient` methods. Local admin app
 In a Node-capable React environment, use the SDK-backed client:
 
 ```tsx
-import { ZapperProvider } from "@mp-lb/zapper-react";
-import { createZapperNodeClient } from "@mp-lb/zapper-react/node";
+import { ZapperProvider } from "@mplb/zapper-react";
+import { createZapperNodeClient } from "@mplb/zapper-react/node";
 
 const client = createZapperNodeClient();
 ```
 
-The Node client calls `@mp-lb/zapper-sdk` directly. It does not invoke the `zap` CLI.
+The Node client calls `@mplb/zapper-sdk` directly. It does not invoke the `zap` CLI.

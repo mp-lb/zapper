@@ -15,7 +15,7 @@ This is a snapshot of the copy from the pre-redesign landing page in
 - Product label: `zapper`
 - Headline: `The process manager for agents.`
 - Body: `Declarative, stateful, isolated per worktree. One agent spins the stack up, another checks status. No PIDs, no long-lived terminals, no port clashes. Native processes and Docker containers, one yaml, one CLI.`
-- Primary CTA command: `npm i -g @mp-lb/zapper`
+- Primary CTA command: `npm i -g @mplb/zapper`
 - Secondary CTA: `Read the docs →`
 
 ## Terminal Demo
@@ -148,7 +148,7 @@ docker:
 
 - Heading: `Give your agents a stack they can drive.`
 - Body: `One yaml. One CLI. Stateful, detached, isolated. Works just as well when the only agent at the keyboard is you.`
-- Install command: `npm install -g @mp-lb/zapper`
+- Install command: `npm install -g @mplb/zapper`
 
 ## Footer
 

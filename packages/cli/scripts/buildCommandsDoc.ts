@@ -1,14 +1,14 @@
 /**
  * Zapper-specific assembly of docs/tech/commands.md: wraps the generated
  * commander reference in a hand-authored header/footer. The generator itself
- * (generateCliReference) lives in the shared @mp-lb/cli-docs package; the zapper
+ * (generateCliReference) lives in the shared @mplb/cli-docs package; the zapper
  * details (which command tree, which shortcuts, the narrative prose) live here.
  */
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { Command } from "commander";
-import { generateCliReference } from "@mp-lb/cli-docs";
+import { generateCliReference } from "@mplb/cli-docs";
 import { CommanderCli } from "../src/cli/CommanderCli";
 
 const SCRIPTS_DIR = dirname(fileURLToPath(import.meta.url));

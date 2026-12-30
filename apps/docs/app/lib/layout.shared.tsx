@@ -1,4 +1,4 @@
-import { baseOptions as presetBaseOptions } from '@mp-lb/fumadocs-preset';
+import { baseOptions as presetBaseOptions } from '@mplb/fumadocs-preset';
 import { appName, gitConfig } from './shared';
 
 export function baseOptions() {

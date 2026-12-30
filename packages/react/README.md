@@ -1,17 +1,17 @@
-# @mp-lb/zapper-react
+# @mplb/zapper-react
 
 React hooks for local Zapper project controls.
 
 The package keeps the execution boundary explicit:
 
 - Browser apps use `ZapperProvider` with an app-owned RPC/fetch client.
-- Node-capable React environments can use `createZapperNodeClient()` from `@mp-lb/zapper-react/node`.
+- Node-capable React environments can use `createZapperNodeClient()` from `@mplb/zapper-react/node`.
 - Hooks never shell out to `zap`.
 
 ## Install
 
 ```sh
-pnpm add @mp-lb/zapper-react @mp-lb/zapper-sdk
+pnpm add @mplb/zapper-react @mplb/zapper-sdk
 ```
 
 ## Browser or Admin App
@@ -21,7 +21,7 @@ import {
   ZapperProvider,
   createZapperFetchClient,
   useZapperProject,
-} from "@mp-lb/zapper-react";
+} from "@mplb/zapper-react";
 
 const client = createZapperFetchClient({ endpoint: "/api/zapper" });
 
@@ -69,8 +69,8 @@ Your endpoint should call the method named by the request body against a server-
 ## Node-Capable React
 
 ```tsx
-import { ZapperProvider, useZapperProject } from "@mp-lb/zapper-react";
-import { createZapperNodeClient } from "@mp-lb/zapper-react/node";
+import { ZapperProvider, useZapperProject } from "@mplb/zapper-react";
+import { createZapperNodeClient } from "@mplb/zapper-react/node";
 
 const client = createZapperNodeClient();
 
@@ -98,4 +98,4 @@ function ProjectControls() {
 }
 ```
 
-The Node client uses `@mp-lb/zapper-sdk` directly. It loads `zap.yaml`, reads status and links, and runs `up`, `down`, `restart`, `profile use`, and `profile reset` through SDK APIs.
+The Node client uses `@mplb/zapper-sdk` directly. It loads `zap.yaml`, reads status and links, and runs `up`, `down`, `restart`, `profile use`, and `profile reset` through SDK APIs.
